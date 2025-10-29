@@ -1,0 +1,1 @@
+<?php /**PATH C:\xampp\htdocs\entreferragens\resources\views/about.blade.php ENDPATH**/ ?>
